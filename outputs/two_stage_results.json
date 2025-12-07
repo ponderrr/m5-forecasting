@@ -1,0 +1,14 @@
+{
+  "classifier_accuracy": 0.7349199862637362,
+  "classifier_f1": 0.7427050150511199,
+  "mae_combined": 1.4064769744873047,
+  "rmse_combined": 3.0734857754195875,
+  "mae_threshold": 1.3785128593444824,
+  "rmse_threshold": 3.0586345957322134,
+  "lstm_mae": 1.3760347366333008,
+  "lstm_rmse": 3.2555042020489093,
+  "comparison": {
+    "lstm_vs_twostage_mae_diff": -0.030442237854003906,
+    "best_method": "LSTM"
+  }
+}

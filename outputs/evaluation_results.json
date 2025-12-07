@@ -1,0 +1,39 @@
+{
+  "test_mae": 1.3760347366333008,
+  "test_rmse": 3.2555042020489093,
+  "directional_accuracy": 0.4982882892473521,
+  "train_mae": 1.1814006567001343,
+  "val_mae": 1.3214538097381592,
+  "best_val_mae": 1.3091306686401367,
+  "epochs_trained": 17,
+  "training_time_seconds": 3476.870685,
+  "horizon_results": [
+    {
+      "Horizon": "Days 1-7",
+      "MAE": 1.3135285377502441,
+      "RMSE": 3.134165179302901
+    },
+    {
+      "Horizon": "Days 8-14",
+      "MAE": 1.340950608253479,
+      "RMSE": 3.169333807080075
+    },
+    {
+      "Horizon": "Days 15-21",
+      "MAE": 1.3614473342895508,
+      "RMSE": 3.1869404619566772
+    },
+    {
+      "Horizon": "Days 22-28",
+      "MAE": 1.4882123470306396,
+      "RMSE": 3.516955043545526
+    }
+  ],
+  "baseline_comparison": {
+    "best_baseline_mae": 1.6582175448126018,
+    "lstm_mae": 1.3760347366333008,
+    "improvement_pct": 17.01723691575046
+  },
+  "n_test_sequences": 104000,
+  "n_test_predictions": 2912000
+}
