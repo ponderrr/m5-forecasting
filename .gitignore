@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+
+# Data files (large)
+*.csv
+data/
+*.parquet
+
+# Model files (large)
+models/*.keras
+models/*.h5
+*.pkl
+
+# Logs
+*.log
+*.txt
+execution_log.txt
+overnight_log.txt
+
+# System
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Outputs (too large for git)
+outputs/*.npy
+outputs/*.parquet
+
+# Keep structure but ignore large files
+!data/.gitkeep
+!models/.gitkeep
+!outputs/.gitkeep
+
+# Keep specific small files
+!README.md
+!requirements.txt
+!*_summary.md
+!*_outline.md
+!instructions/*.md
+
+# Keep results directory files
+!results/*.json
+!results/*.csv
+!results/*.txt
+!results/*.png
+
+# Keep model metadata (small JSON/text files)
+!models/*.json
+!models/*.txt
+
+# Keep output metadata (small JSON/text files)
+!outputs/*.json
+!outputs/*.txt
+!outputs/*.png
