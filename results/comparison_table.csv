@@ -1,0 +1,5 @@
+Variant,Description,Test MAE,Test RMSE,Dir Accuracy,Training Time (min),Epochs,vs Original
+variant1_gpu_baseline,Baseline model (verify setup),1.3254754543304443,3.0894540572348923,0.4987168608230978,46.00555944442749,19,+3.7%
+variant4_weighted_loss,Weighted MAE (force spike prediction),1.3293157815933228,3.060159061012798,0.4960509945230064,84.02121826012929,28,+3.4%
+variant3_larger_model,Larger LSTM (more capacity),1.3599814176559448,3.291979585734928,0.5110702304499418,166.19960420926412,39,+1.2%
+variant2_huber_loss,Huber loss (less conservative),1.3703267574310303,3.138052118971161,0.35781502672219323,53.68962687253952,21,+0.4%
