@@ -1,0 +1,71 @@
+{
+  "seq_length": 28,
+  "horizon": 28,
+  "num_features": 32,
+  "n_products": 500,
+  "n_stores": 10,
+  "n_categories": 3,
+  "n_depts": 7,
+  "lstm_units": [
+    128,
+    64
+  ],
+  "dense_units": [
+    64,
+    32
+  ],
+  "dropout_rate": 0.2,
+  "embedding_dims": {
+    "product": 32,
+    "store": 16,
+    "category": 8,
+    "dept": 8
+  },
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "loss": "mae",
+  "total_params": 188012,
+  "train_sequences": 658500,
+  "val_sequences": 97500,
+  "test_sequences": 104000,
+  "feature_cols": [
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_28",
+    "rolling_mean_7",
+    "rolling_mean_28",
+    "rolling_std_7",
+    "rolling_std_28",
+    "rolling_max_28",
+    "rolling_min_28",
+    "days_since_last_sale",
+    "sale_frequency_7d",
+    "sale_frequency_28d",
+    "consecutive_zeros",
+    "historical_sparsity",
+    "sell_price",
+    "price_change",
+    "price_relative",
+    "price_volatility",
+    "dow_sin",
+    "dow_cos",
+    "dom_sin",
+    "dom_cos",
+    "month_sin",
+    "month_cos",
+    "is_weekend",
+    "is_month_start",
+    "is_month_end",
+    "is_holiday",
+    "snap_CA",
+    "snap_TX",
+    "snap_WI"
+  ],
+  "id_cols": [
+    "id_encoded",
+    "store_id_encoded",
+    "cat_id_encoded",
+    "dept_id_encoded"
+  ]
+}
